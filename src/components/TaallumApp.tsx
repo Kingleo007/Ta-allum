@@ -524,22 +524,17 @@ export default function TaallumApp() {
     <div className="min-h-dvh w-full flex flex-col items-center justify-center sm:py-4 sm:px-3">
       {/* Warm hand-drawn sketchbook phone container */}
       <main className="w-full max-w-md min-h-dvh sm:min-h-[820px] sm:max-h-[920px] bg-[#FFFDF6] sm:sketch-card sm:blob-frame flex flex-col overflow-hidden relative">
-        {/* Top Sunny Cartoon Header */}
-        <header className="px-4 pt-3.5 pb-2.5 bg-[#FFD166] border-b-[3px] border-[#1F1B16] flex items-center justify-between gap-2 z-10">
+        {/* Top Sunny Yellow Pixel Header */}
+        <header className="px-4 pt-3.5 pb-2.5 pixel-header-bg border-b-[3px] border-[#1F1B16] flex items-center justify-between gap-2 z-10">
           <div className="flex items-center gap-2.5">
             <div className="w-11 h-10 rounded-2xl bg-[#FFFDF6] border-[2.5px] border-[#1F1B16] shadow-[2px_2px_0px_#1F1B16] flex items-center justify-center overflow-hidden px-0.5">
               <MtDaiMascot state="idle" size={38} />
             </div>
-            <div>
-              <div className="flex items-center gap-1.5">
-                <h1 className="text-lg font-extrabold tracking-tight text-[#1F1B16] leading-none">
-                  Ta&apos;allum
-                </h1>
-                <span className="text-[11px] font-bold text-[#1F1B16] bg-[#FFFDF6] border-2 border-[#1F1B16] px-1.5 py-0.5 rounded-full leading-none">
-                  ता&apos;ल्लुम
-                </span>
-              </div>
-              <p className="text-[11px] font-bold text-[#4A3B22] mt-0.5 leading-tight">
+            <div className="bg-[#FFFDF6]/80 px-2.5 py-1 rounded-xl border-2 border-[#1F1B16] shadow-[2px_2px_0px_#1F1B16]">
+              <h1 className="text-lg font-extrabold tracking-tight text-[#1F1B16] leading-none">
+                Ta&apos;allum
+              </h1>
+              <p className="text-[10px] font-bold text-[#4A3B22] mt-0.5 leading-tight">
                 with Dai <span className="text-[9px] opacity-75">(Mt. Dai)</span>
               </p>
             </div>
@@ -587,8 +582,8 @@ export default function TaallumApp() {
           </div>
         </header>
 
-        {/* Hand-drawn Himalayan Hills & Clouds Banner (Day Sun / Night Moon) + Dialect Pills */}
-        <div className={`relative border-b-[3px] border-[#1F1B16] ${isDay ? "bg-[#D8F3FF]" : "bg-[#1E2952]"}`}>
+        {/* Enhanced 1:1 Pixel-Art Himalayan Valley Banner (Day = Sun, Night = Moon) */}
+        <div className={`relative border-b-[3px] border-[#1F1B16] ${isDay ? "bg-[#8CD0FA]" : "bg-[#0B132B]"}`}>
           <HimalayanBackdrop isDay={isDay} />
           {/* Dialect Touch Selector floating neatly over the green hills */}
           <div className="absolute inset-x-3 bottom-2 flex items-center gap-1.5">
@@ -632,8 +627,8 @@ export default function TaallumApp() {
           </div>
         )}
 
-        {/* CENTER PLAYFUL VOICE STAGE */}
-        <section className="flex-1 flex flex-col items-center justify-between px-4 py-3.5 gap-3 overflow-y-auto">
+        {/* CENTER PLAYFUL VOICE STAGE (Crisp White Pixel Background) */}
+        <section className="flex-1 flex flex-col items-center justify-between px-4 py-3.5 gap-3 overflow-y-auto pixel-center-bg">
           {/* Active Topic Pill */}
           <button
             onClick={() => setActivePanel(activePanel === "syllabus" ? "none" : "syllabus")}
@@ -679,17 +674,17 @@ export default function TaallumApp() {
                     ? "Interrupt and speak"
                     : "Tap to speak"
                 }
-                className={`relative z-10 w-40 h-40 rounded-full sketch-orb flex flex-col items-center justify-center gap-0.5 cursor-pointer ${
+                className={`relative z-10 w-40 h-40 rounded-full sketch-orb flex flex-col items-center justify-center gap-1 cursor-pointer ${
                   voiceState === "listening"
-                    ? "bg-[#57CC99]"
+                    ? "pixel-orb-green"
                     : voiceState === "speaking"
-                    ? "bg-[#FFD166]"
+                    ? "pixel-orb-yellow"
                     : voiceState === "thinking"
                     ? "bg-[#7DD3FC]"
-                    : "bg-[#FF9F7A]"
+                    : "pixel-orb-orange"
                 }`}
               >
-                <MtDaiMascot state={voiceState} size={100} />
+                <MtDaiMascot state={voiceState} size={102} />
                 <span className="px-2.5 py-0.5 rounded-full bg-[#FFFDF6] border-2 border-[#1F1B16] text-[11px] font-extrabold tracking-wide uppercase text-[#1F1B16] -mt-1 flex items-center gap-1">
                   {voiceState === "listening" ? (
                     <>
@@ -939,8 +934,8 @@ export default function TaallumApp() {
         {/* BRIGHT SKETCHBOOK SLIDE-UP DRAWERS */}
         {activePanel !== "none" && (
           <div className="absolute inset-x-0 bottom-0 top-14 bg-[#FFFDF6] z-30 flex flex-col border-t-[3px] border-[#1F1B16]">
-            <div className="px-4 py-3 border-b-[3px] border-[#1F1B16] bg-[#FFD166] flex items-center justify-between">
-              <h2 className="text-sm font-extrabold text-[#1F1B16]">
+            <div className="px-4 py-3 border-b-[3px] border-[#1F1B16] pixel-header-bg flex items-center justify-between">
+              <h2 className="text-sm font-extrabold text-[#1F1B16] bg-[#FFFDF6]/85 px-2.5 py-0.5 rounded-xl border-2 border-[#1F1B16]">
                 {activePanel === "syllabus" && "UBSE Syllabus & Voice Modes"}
                 {activePanel === "weak_words" &&
                   `Tough Words · Need Practice (${weakWords.length} saved · ${masteredCount} learned)`}

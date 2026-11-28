@@ -17,6 +17,51 @@ body {
 }
 
 /* Hand-drawn thick ink borders & comic shadows */
+.pixel-header-bg {
+  background-color: #ffd166;
+  background-image:
+    linear-gradient(rgba(255, 240, 175, 0.22), rgba(255, 232, 130, 0.22)),
+    url("/pixel-yellow.jpg");
+  background-size: auto, 96px 96px;
+  background-repeat: repeat;
+  image-rendering: pixelated;
+}
+
+.pixel-center-bg {
+  background-color: #ffffff;
+  background-image: url("/pixel-white.svg");
+  background-size: 100% auto;
+  background-position: top center;
+  background-repeat: no-repeat;
+  image-rendering: pixelated;
+}
+
+.pixel-orb-orange {
+  background-color: #ff9f7a;
+  background-image: url("/pixel-orange.svg");
+  background-size: 88px 88px;
+  background-repeat: repeat;
+  image-rendering: pixelated;
+}
+
+.pixel-orb-green {
+  background-color: #57cc99;
+  background-image: url("/pixel-camo-green.svg");
+  background-size: 96px 96px;
+  background-repeat: repeat;
+  image-rendering: pixelated;
+}
+
+.pixel-orb-yellow {
+  background-color: #ffd166;
+  background-image:
+    linear-gradient(rgba(255, 240, 175, 0.3), rgba(255, 232, 130, 0.3)),
+    url("/pixel-yellow.jpg");
+  background-size: auto, 84px 84px;
+  background-repeat: repeat;
+  image-rendering: pixelated;
+}
+
 .sketch-card {
   border: 3px solid #1f1b16;
   box-shadow: 5px 5px 0px #1f1b16;
