@@ -1,0 +1,117 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: light;
+}
+
+body {
+  background-color: #fff8e7;
+  background-image:
+    radial-gradient(#e7d7b5 1.4px, transparent 1.4px),
+    linear-gradient(180deg, #dcf4ff 0%, #fff8e7 36%, #fef3d4 100%);
+  background-size: 22px 22px, 100% 100%;
+  color: #1f1b16;
+  min-height: 100dvh;
+  font-family: "Fredoka", "Chalkboard SE", "Marker Felt", "Arial Rounded MT Bold", "Nunito", ui-rounded, system-ui, -apple-system, sans-serif;
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* Hand-drawn thick ink borders & comic shadows */
+.sketch-card {
+  border: 3px solid #1f1b16;
+  box-shadow: 5px 5px 0px #1f1b16;
+}
+
+.sketch-card-sm {
+  border: 2.5px solid #1f1b16;
+  box-shadow: 3px 3px 0px #1f1b16;
+}
+
+.sketch-btn {
+  border: 2.5px solid #1f1b16;
+  box-shadow: 3px 3px 0px #1f1b16;
+  transition: transform 110ms ease, box-shadow 110ms ease, background-color 140ms ease;
+}
+
+.sketch-btn:hover {
+  transform: translate(-1px, -1px);
+  box-shadow: 4px 4px 0px #1f1b16;
+}
+
+.sketch-btn:active {
+  transform: translate(3px, 3px);
+  box-shadow: 0px 0px 0px #1f1b16;
+}
+
+.sketch-orb {
+  border: 4px solid #1f1b16;
+  box-shadow: 7px 7px 0px #1f1b16;
+  transition: transform 130ms ease, box-shadow 130ms ease;
+}
+
+.sketch-orb:hover {
+  transform: translate(-1px, -2px);
+  box-shadow: 8px 9px 0px #1f1b16;
+}
+
+.sketch-orb:active {
+  transform: translate(5px, 5px);
+  box-shadow: 1px 1px 0px #1f1b16;
+}
+
+/* Organic wobbly cartoon corners */
+.blob-frame {
+  border-radius: 34px 30px 36px 32px / 30px 36px 30px 34px;
+}
+
+.blob-bubble {
+  border-radius: 26px 28px 24px 28px / 24px 22px 26px 24px;
+}
+
+.blob-pill {
+  border-radius: 999px 999px 999px 999px;
+}
+
+@keyframes floatSlow {
+  0%, 100% {
+    transform: translateY(0px) rotate(-1deg);
+  }
+  50% {
+    transform: translateY(-5px) rotate(1.5deg);
+  }
+}
+
+@keyframes cartoonPulse {
+  0% {
+    transform: scale(0.96);
+    opacity: 0.75;
+  }
+  70% {
+    transform: scale(1.18);
+    opacity: 0;
+  }
+  100% {
+    transform: scale(1.18);
+    opacity: 0;
+  }
+}
+
+.animate-float {
+  animation: floatSlow 3.2s ease-in-out infinite;
+}
+
+.animate-cartoon-pulse {
+  animation: cartoonPulse 1.7s cubic-bezier(0.24, 0, 0.38, 1) infinite;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(31, 27, 22, 0.25);
+  border-radius: 9999px;
+}

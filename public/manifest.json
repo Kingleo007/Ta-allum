@@ -1,0 +1,18 @@
+{
+  "name": "Ta'allum — Voice-First English Buddy",
+  "short_name": "Ta'allum",
+  "description": "Friendly, eyes-free, voice-first English tutor for Uttarakhand government school students using simple Hindi, Garhwali, and Kumaoni.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#fff8e7",
+  "theme_color": "#ffd166",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

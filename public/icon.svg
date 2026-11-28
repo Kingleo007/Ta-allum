@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="116" fill="#FFD166" stroke="#1F1B16" stroke-width="24"/>
+  <!-- Blue Mountain Mt. Dai -->
+  <path d="M52 406 C104 374 138 298 164 256 C188 218 228 118 264 118 C298 118 336 206 364 256 C392 304 420 364 460 404 C362 432 150 432 52 406 Z" fill="#3B9EFF" stroke="#1F1B16" stroke-width="20" stroke-linejoin="round"/>
+  <!-- Snow cap -->
+  <path d="M180 218 C206 168 238 120 264 120 C292 120 318 166 344 218 C328 232 310 226 300 210 C288 238 274 260 256 258 C238 256 238 216 226 206 C214 230 198 242 180 218 Z" fill="#F0FAFF" stroke="#1F1B16" stroke-width="16" stroke-linejoin="round"/>
+  <!-- Cool sunglasses -->
+  <path d="M134 254 L380 254 L380 278 L364 284 C360 324 334 348 300 348 C272 348 258 324 254 296 L248 296 C244 324 230 348 202 348 C168 348 142 324 138 284 L134 278 Z" fill="#1F1B16"/>
+  <path d="M156 270 L238 270 C238 308 224 330 198 330 C172 330 156 308 156 270 Z" fill="#2D3138"/>
+  <path d="M268 270 L350 270 C350 308 334 330 308 330 C282 330 268 308 268 270 Z" fill="#2D3138"/>
+  <path d="M174 316 L200 274 M286 316 L312 274" stroke="#FFFFFF" stroke-width="12" stroke-linecap="round" opacity="0.65"/>
+  <!-- Warm smile -->
+  <path d="M224 364 Q256 398 288 364" fill="none" stroke="#1F1B16" stroke-width="16" stroke-linecap="round"/>
+</svg>

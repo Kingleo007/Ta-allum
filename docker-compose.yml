@@ -1,0 +1,15 @@
+services:
+  taallum:
+    image: taallum:latest
+    build: .
+    container_name: taallum
+    ports:
+      - "3000:3000"
+    environment:
+      - NODE_ENV=production
+      - PORT=3000
+      - HOSTNAME=0.0.0.0
+      - GEMINI_API_KEY=${GEMINI_API_KEY:-}
+      - GEMINI_MODEL=${GEMINI_MODEL:-gemini-3.1-flash-lite}
+      - AUTH_SECRET=${AUTH_SECRET:-}
+    restart: unless-stopped
