@@ -27,3 +27,7 @@ pnpm-debug.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# local pitch decks / large template slides
+*.pptx
+Taallum_Pitch_Deck.pdf

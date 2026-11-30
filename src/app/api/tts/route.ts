@@ -2,6 +2,7 @@ import { NextRequest, NextResponse } from "next/server";
 import { prepareTextForHindiMaleTTS } from "@/lib/hindiSpeech";
 
 export const runtime = "nodejs";
+export const maxDuration = 30;
 
 interface TtsCacheEntry {
   buffer: Buffer;

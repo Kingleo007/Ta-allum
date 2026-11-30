@@ -3,6 +3,8 @@ import { runGeminiTutor } from "@/lib/geminiTutor";
 import { runLocalTutor } from "@/lib/localTutor";
 import { TutorApiRequest } from "@/lib/types";
 
+export const maxDuration = 30;
+
 function getConfiguredServerKey(): string {
   const raw = (process.env.GEMINI_API_KEY || "").trim();
   if (!raw || raw === "your_gemini_api_key_here") return "";
